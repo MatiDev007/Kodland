@@ -1,1 +1,1 @@
-Hola
+Print("Hello world");
